@@ -1,12 +1,12 @@
 # SST-1M bibliography
 
-_Generated automatically from `sst1m.bib` — do not edit by hand. 61 entries._
+_Generated automatically from `sst1m.bib` — do not edit by hand. 59 entries._
 
 - [Project overviews and status](#project-overviews-and-status) (5)
 - [Telescope structure, optics, calibration and control](#telescope-structure-optics-calibration-and-control) (12)
 - [Camera, DigiCam and photosensors](#camera-digicam-and-photosensors) (17)
 - [Performance, simulations and data analysis](#performance-simulations-and-data-analysis) (8)
-- [Astrophysical observations](#astrophysical-observations) (9)
+- [Astrophysical observations](#astrophysical-observations) (7)
 - [Prospects and array design](#prospects-and-array-design) (6)
 - [Theses](#theses) (4)
 
@@ -67,11 +67,9 @@ _Generated automatically from `sst1m.bib` — do not edit by hand. 61 entries._
 ## Astrophysical observations
 
 - Juryšek, Tavernier and Novotný, **Observation of Astrophysical Sources with SST-1M Telescopes -- First Results**, 8th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy, 2025. [arXiv:2507.17451](https://arxiv.org/abs/2507.17451)
-- Araudo et al., **Observation of VER 2019+368 with the SST-1M stereoscopic system**, 39th International Cosmic Ray Conference, 703, 2025.
 - Juryšek, Tavernier and Müller (SST-1M Collaboration), **Observation of VER J2019+368 with the SST-1M stereoscopic system**, PoS ICRC2025, 703, 2025. [doi:10.22323/1.501.0703](https://doi.org/10.22323/1.501.0703)
 - Alispach et al., **Observation of the Crab Nebula with the Single-Mirror Small-Size Telescope stereoscopic system at low altitude**, Astron. Astrophys. 699, A255, 2025. [doi:10.1051/0004-6361/202555292](https://doi.org/10.1051/0004-6361/202555292) · [arXiv:2506.01733](https://arxiv.org/abs/2506.01733)
-- Muthyala et al., **SST-1M Observations of Markarian 421**, 39th International Cosmic Ray Conference, 2025. [arXiv:2507.18445](https://arxiv.org/abs/2507.18445)
-- Muthyala et al. (SST-1M Collaboration), **SST-1M observation of Markarian 421**, PoS ICRC2025, 776, 2025. [doi:10.22323/1.501.0776](https://doi.org/10.22323/1.501.0776)
+- Muthyala et al. (SST-1M Collaboration), **SST-1M observation of Markarian 421**, PoS ICRC2025, 776, 2025. [doi:10.22323/1.501.0776](https://doi.org/10.22323/1.501.0776) · [arXiv:2507.18445](https://arxiv.org/abs/2507.18445)
 - Alispach et al. (SST-1M Collaboration), **Stereo observations of CTA 1 with SST-1M**, PoS ICRC2025, 719, 2025. [doi:10.22323/1.501.0719](https://doi.org/10.22323/1.501.0719) · [arXiv:2509.26068](https://arxiv.org/abs/2509.26068)
 - Tavernier (SST-1M Collaboration), **SST-1M : Commissioning and Preliminary Observation Results**, 2024. [arXiv:2409.18587](https://arxiv.org/abs/2409.18587)
 - Seweryn et al. (CTA Consortium Collaboration), **Development of an optical system for the SST-1M telescope of the Cherenkov Telescope Array observatory**, PoS ICRC2015, 998, 2016. [doi:10.22323/1.236.0998](https://doi.org/10.22323/1.236.0998) · [arXiv:1508.06795](https://arxiv.org/abs/1508.06795)
