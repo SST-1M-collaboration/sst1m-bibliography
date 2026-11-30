@@ -1,0 +1,32 @@
+name: Compile LaTeX bibliography
+
+on:
+  push:
+    branches: [main]
+    paths: ["sst1m.bib", "latex/**", ".github/workflows/latex.yml"]
+  pull_request:
+    paths: ["sst1m.bib", "latex/**", ".github/workflows/latex.yml"]
+  workflow_dispatch:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with pdflatex + bibtex
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: sst1m-bibliography.tex
+          working_directory: latex
+          latexmk_use_lualatex: false
+          args: -pdf -file-line-error -halt-on-error -interaction=nonstopmode
+      - name: Report BibTeX warnings and fail on errors
+        run: |
+          cat latex/sst1m-bibliography.blg
+          if grep -E "^(I was expecting|I'm skipping|Repeated entry|You're missing|Illegal|.*---line [0-9]+ of file)" latex/sst1m-bibliography.blg; then
+            echo "::error::BibTeX reported errors"; exit 1; fi
+          echo "warnings: $(grep -c '^Warning--' latex/sst1m-bibliography.blg || true)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sst1m-bibliography-pdf
+          path: latex/sst1m-bibliography.pdf
